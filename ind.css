@@ -1,0 +1,478 @@
+/* ===========================
+COREX STYLE.CSS
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+animation:corexReveal .9s ease forwards;
+
+background:#0B0F19;
+
+color:white;
+
+overflow-x:hidden;
+
+}
+
+/* ===========================
+NAVBAR
+=========================== */
+
+.navbar{
+
+background:rgba(10,10,10,.65)!important;
+
+backdrop-filter:blur(15px);
+
+padding:18px 0;
+
+transition:.4s;
+
+}
+
+.navbar-brand{
+
+font-size:28px;
+
+font-weight:700;
+
+color:#ff4d4d!important;
+
+}
+
+.nav-link{
+
+color:white!important;
+
+margin-left:20px;
+
+position:relative;
+
+font-weight:500;
+
+transition:.3s;
+
+}
+
+.nav-link::after{
+
+content:"";
+
+position:absolute;
+
+width:0;
+
+height:2px;
+
+left:0;
+
+bottom:-5px;
+
+background:#ff4d4d;
+
+transition:.4s;
+
+}
+
+.nav-link:hover::after{
+
+width:100%;
+
+}
+
+.nav-link:hover{
+
+color:#ff4d4d!important;
+
+}
+
+.navbar-toggler{
+
+border:none;
+
+}
+
+/* ===========================
+BUTTONS
+=========================== */
+
+.btn-danger{
+
+background:#ff4d4d;
+
+border:none;
+
+padding:12px 28px;
+
+border-radius:14px;
+
+font-weight:600;
+
+transition:.4s;
+
+box-shadow:
+
+0 0 15px rgba(255,77,77,.3);
+
+}
+
+.btn-danger:hover{
+
+transform:translateY(-4px);
+
+background:#ff2d2d;
+
+box-shadow:
+
+0 10px 30px rgba(255,77,77,.6);
+
+}
+
+/* ===========================
+HERO
+=========================== */
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+
+align-items:center;
+
+padding-top:90px;
+
+}
+
+.hero h1{
+
+font-size:4rem;
+
+line-height:1.2;
+
+animation:fadeUp 1s ease forwards;
+
+}
+
+.hero p{
+
+color:#c7c7c7;
+
+font-size:1.1rem;
+
+margin-top:20px;
+
+animation:fadeUp 1.4s ease forwards;
+
+}
+
+.hero .btn{
+
+margin-top:25px;
+
+animation:fadeUp 1.7s ease forwards;
+
+}
+
+.hero img{
+
+max-width:90%;
+
+animation:float 4s ease infinite;
+
+filter:drop-shadow(
+
+0 0 40px
+
+rgba(255,77,77,.25)
+
+);
+
+}
+
+/* ===========================
+MEMBERSHIPS
+=========================== */
+
+section{
+
+padding:100px 0;
+
+}
+
+section h2{
+
+font-size:2.8rem;
+
+font-weight:700;
+
+margin-bottom:60px;
+
+}
+
+.card{
+
+background:
+
+rgba(255,255,255,.03);
+
+border:1px solid rgba(255,255,255,.05);
+
+backdrop-filter:blur(12px);
+
+padding:25px;
+
+border-radius:25px;
+
+transition:.4s;
+
+overflow:hidden;
+
+position:relative;
+
+}
+
+.card::before{
+
+content:"";
+
+position:absolute;
+
+width:200px;
+
+height:200px;
+
+background:
+
+rgba(255,77,77,.08);
+
+border-radius:50%;
+
+top:-80px;
+
+right:-80px;
+
+}
+
+.card:hover{
+
+transform:
+
+translateY(-12px);
+
+box-shadow:
+
+0 20px 40px
+
+rgba(255,77,77,.15);
+
+}
+
+.card h3{
+
+font-size:2rem;
+
+font-weight:700;
+
+margin-bottom:25px;
+
+}
+
+.card p{
+
+color:#bdbdbd;
+
+margin:12px 0;
+
+}
+
+.card button{
+
+margin-top:20px;
+
+}
+
+/* ===========================
+FOOTER
+=========================== */
+
+footer{
+
+background:#070A12;
+
+padding:30px;
+
+font-size:15px;
+
+color:#888;
+
+}
+
+/* ===========================
+ANIMATIONS
+=========================== */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:
+
+translateY(50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+
+translateY(0);
+
+}
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:
+
+translateY(0px);
+
+}
+
+50%{
+
+transform:
+
+translateY(-18px);
+
+}
+
+100%{
+
+transform:
+
+translateY(0px);
+
+}
+
+}
+
+@keyframes corexReveal{
+
+0%{
+
+opacity:0;
+
+transform:translateY(30px);
+
+filter:blur(6px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+filter:blur(0);
+
+}
+
+}
+
+/* ===========================
+SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#10131d;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#ff4d4d;
+
+border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#ff2d2d;
+
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:991px){
+
+.hero{
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:3rem;
+
+}
+
+.hero img{
+
+margin-top:40px;
+
+max-width:70%;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero h1{
+
+font-size:2.3rem;
+
+}
+
+section h2{
+
+font-size:2rem;
+
+}
+
+.card{
+
+margin-bottom:20px;
+
+}
+
+}
